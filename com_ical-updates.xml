@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>Ical Calendar</name>
+        <description>Renders a shared iCal (.ics) feed as a month calendar.</description>
+        <element>com_ical</element>
+        <type>component</type>
+        <version>1.6.0</version>
+        <infourl>https://github.com/Vrijschaker-Landegem/joomla_plugin_updates/releases/tag/com_ical-v1.6.0</infourl>
+        <downloads>
+            <url>https://github.com/Vrijschaker-Landegem/joomla_plugin_updates/releases/download/com_ical-v1.6.0/com_ical.zip</url>
+            <label>v1.6.0</label>
+        </downloads>
+        <targetplatform name="joomla" version="6" />
+        <php_minimum>8.1</php_minimum>
+        <stability>stable</stability>
+    </update>
+</updates>
