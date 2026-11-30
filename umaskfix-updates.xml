@@ -5,6 +5,21 @@
         <description>Chmods com_media-saved files to 0644 and their directories to 0755 (workaround for hosts whose default ACL overrides the umask).</description>
         <element>umaskfix</element>
         <type>plugin</type>
+        <version>1.2.2</version>
+        <infourl>https://github.com/Vrijschaker-Landegem/joomla_plugin_updates/releases/tag/umaskfix-v1.2.2</infourl>
+        <downloads>
+            <url>https://github.com/Vrijschaker-Landegem/joomla_plugin_updates/releases/download/umaskfix-v1.2.2/umaskfix.zip</url>
+            <label>v1.2.2</label>
+        </downloads>
+        <targetplatform name="joomla" version="6" />
+        <php_minimum>8.1</php_minimum>
+        <stability>stable</stability>
+    </update>
+    <update>
+        <name>Umask Fix (0644/0755)</name>
+        <description>Chmods com_media-saved files to 0644 and their directories to 0755 (workaround for hosts whose default ACL overrides the umask).</description>
+        <element>umaskfix</element>
+        <type>plugin</type>
         <version>1.2.1</version>
         <infourl>https://github.com/Vrijschaker-Landegem/joomla_plugin_updates/releases/tag/umaskfix-v1.2.1</infourl>
         <downloads>
